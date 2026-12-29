@@ -1,3 +1,9 @@
 # EN
+Battleships for two players on one computer. The game is only in Czech with a bit of English.
+First, each player places their ships (Umístit selects a ship, move it with the arrow buttons, ROTATE turns it, PLACE confirms it) and clicks READY. Ships can't touch each other. Then you take turns: click on a square in the ENEMY field and press FIRE. Whoever sinks the whole enemy fleet first wins.
+Between turns there is a waiting screen so you can swap seats, and the Hide button covers your ships. Before a new game, press RESET when placing ships.
 
 # CZ
+Lodičky pro dva hráče na jednom počítači. Hra je jenom česky s trochou angličtiny.
+Nejdřív si každý hráč rozmístí lodě (Umístit vybere loď, posouvá se tlačítky se směry, ROTATE ji otočí, PLACE potvrdí) a klikne na READY. Lodě se nesmí dotýkat. Pak se střídáte: klikněte na políčko v poli ENEMY a zmáčkněte FIRE. Kdo první potopí celou nepřátelskou flotilu, vyhrál.
+Mezi tahy je čekací obrazovka, abyste se mohli vystřídat, a tlačítko Hide zakryje vaše lodě. Před novou hrou zmáčkněte při rozmisťování RESET.
